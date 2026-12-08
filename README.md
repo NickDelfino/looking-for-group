@@ -31,7 +31,7 @@ and your D1 database ids for each environment.
 
 To run locally, start up the cloudflare worker locally: `npm run dev`
 
-To get a routable external url, run this command: `npm run ngrok`
+To get a routable external URL, install the official ngrok CLI separately and run `ngrok http 8787`.
 
 This returned url needs to get pasted in the interactions endpoint text box on your app development page.
 
